@@ -1,6 +1,6 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "alerts": [
-  "debt.csv is stale: last entry 2026-09-30, 64 days ago (limit 60)."
+  "debt.csv is stale: last entry 2026-09-30, 65 days ago (limit 60)."
  ]
 }
