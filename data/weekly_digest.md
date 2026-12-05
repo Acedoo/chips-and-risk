@@ -1,19 +1,19 @@
-# Chips and Risk, week to 2026-12-04
+# Chips and Risk, week to 2026-12-05
 
-This week: the AI-dependent lenders still lag the rest of finance when AI falls; CoreWeave rose 13 points against its reference in a week; 1 of the six signs of a turning point are present.
+This week: the AI-dependent lenders still lag the rest of finance when AI falls; CoreWeave rose 5 points against its reference in a week; 1 of the six signs of a turning point are present.
 
-Against 2026-11-27:
+Against 2026-11-28:
 
 | Number | A week ago | Now | Change |
 |---|---|---|---|
-| Lenders' gap in AI sell-offs, last 12 months | -0.23 | -0.23 | 0.00 |
-| AI supply chain since ChatGPT | 3.20x | 3.37x | +0.17x (zone: within past booms to above past booms) |
-| Oracle against the AI chain since Jan 2025 | -54% | -56% | -2 pts |
-| Oracle's largest item with OpenAI, share of its value | 101.9% | 98.3% | -3.6 pts |
-| SoftBank against the Tokyo market since Jan 2025 | -2% | +3% | +5 pts |
-| CoreWeave against the AI chain since Jan 2025 | -28% | -15% | +13 pts |
-| 10-year Treasury yield | 4.85% | 5.08% | +0.23 pts |
-| Broadcom's largest item with Anthropic, share of its value | 11.2% | 9.8% | -1.4 pts (zone: between to could absorb) |
+| Lenders' gap in AI sell-offs, last 12 months | -0.23 | -0.24 | -0.01 |
+| AI supply chain since ChatGPT | 3.20x | 3.26x | +0.06x (zone: within past booms to above past booms) |
+| Oracle against the AI chain since Jan 2025 | -54% | -59% | -5 pts |
+| Oracle's largest item with OpenAI, share of its value | 98.8% | 108.5% | +9.7 pts |
+| SoftBank against the Tokyo market since Jan 2025 | -1% | +3% | +4 pts |
+| CoreWeave against the AI chain since Jan 2025 | -28% | -23% | +5 pts |
+| 10-year Treasury yield | 4.94% | 5.02% | +0.09 pts |
+| Broadcom's largest item with Anthropic, share of its value | 10.8% | 10.6% | -0.2 pts |
 | Lenders' link to chips and power, this year | +0.7 | +0.7 | -0.0 |
 | Capital raised for AI in 2026 so far | 346 | 346 | 0 |
 | Committed credit recognised on the balance sheet | 30% | 30% | 0 pts |
