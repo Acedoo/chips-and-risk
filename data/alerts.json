@@ -1,7 +1,7 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-07",
  "alerts": [
-  "debt.csv is stale: last entry 2026-09-30, 66 days ago (limit 60).",
-  "Zone change, Broadcom's largest item with Anthropic, share of its value: from 'could absorb' to 'between'."
+  "debt.csv is stale: last entry 2026-09-30, 68 days ago (limit 60).",
+  "Zone change, AI supply chain since ChatGPT: from 'above past booms' to 'within past booms; bear market'."
  ]
 }
