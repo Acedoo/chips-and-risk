@@ -1,7 +1,7 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "alerts": [
-  "debt.csv is stale: last entry 2026-09-30, 68 days ago (limit 60).",
-  "Zone change, AI supply chain since ChatGPT: from 'above past booms' to 'within past booms; bear market'."
+  "debt.csv is stale: last entry 2026-09-30, 69 days ago (limit 60).",
+  "Zone change, AI supply chain since ChatGPT: from 'within past booms; bear market' to 'within past booms'."
  ]
 }
