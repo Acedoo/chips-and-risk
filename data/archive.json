@@ -1086,9 +1086,9 @@
  },
  {
   "week": "2026-W50",
-  "date": "2026-12-08",
-  "headline_en": "This week: the AI-dependent lenders still lag the rest of finance when AI falls; Oracle fell 6 points against its reference in a week; 1 of the six signs of a turning point are present.",
-  "headline_es": "Esta semana: los prestamistas de la IA siguen quedándose por detrás del resto del sector financiero en las peores jornadas del sector; Oracle perdió 6 puntos frente a el resto de la cadena; aparecen 1 de las seis señales de punto de inflexión.",
+  "date": "2026-12-09",
+  "headline_en": "This week: the AI-dependent lenders still lag the rest of finance when AI falls; SoftBank rose 7 points against its reference in a week; 1 of the six signs of a turning point are present.",
+  "headline_es": "Esta semana: los prestamistas de la IA siguen quedándose por detrás del resto del sector financiero en las peores jornadas del sector; SoftBank ganó 7 puntos frente a la bolsa de Tokio; aparecen 1 de las seis señales de punto de inflexión.",
   "weekly": [
    {
     "label": "Lenders' gap in AI sell-offs, last 12 months",
@@ -1100,58 +1100,58 @@
    {
     "label": "AI supply chain since ChatGPT",
     "fmt": "{:.2f}x",
-    "prev": 3.255,
-    "now": 3.177,
-    "change": -0.078
+    "prev": 3.342,
+    "now": 3.202,
+    "change": -0.14
    },
    {
     "label": "Oracle against the AI chain since Jan 2025",
     "fmt": "{:+.0f}%",
-    "prev": -53.17,
-    "now": -58.9,
-    "change": -5.73
+    "prev": -55.87,
+    "now": -58.17,
+    "change": -2.3
    },
    {
     "label": "Oracle's largest item with OpenAI, share of its value",
     "fmt": "{:.1f}%",
-    "prev": 95.8,
-    "now": 111.6,
-    "change": 15.8
+    "prev": 98.8,
+    "now": 108.9,
+    "change": 10.1
    },
    {
     "label": "SoftBank against the Tokyo market since Jan 2025",
     "fmt": "{:+.0f}%",
     "prev": 4.73,
-    "now": 9.45,
-    "change": 4.72
+    "now": 8.23,
+    "change": 3.5
    },
    {
     "label": "CoreWeave against the AI chain since Jan 2025",
     "fmt": "{:+.0f}%",
-    "prev": -22.94,
-    "now": -25.36,
-    "change": -2.42
+    "prev": -17.42,
+    "now": -26.52,
+    "change": -9.1
    },
    {
     "label": "10-year Treasury yield",
     "fmt": "{:.2f}%",
-    "prev": 4.922999858856201,
+    "prev": 5.067999839782715,
     "now": 5.004,
-    "change": 0.081
+    "change": -0.064
    },
    {
     "label": "Broadcom's largest item with Anthropic, share of its value",
     "fmt": "{:.1f}%",
-    "prev": 10.4,
-    "now": 10.9,
-    "change": 0.5
+    "prev": 9.9,
+    "now": 10.8,
+    "change": 0.9
    },
    {
     "label": "Lenders' link to chips and power, this year",
     "fmt": "{:+.1f}",
-    "prev": 0.69,
+    "prev": 0.66,
     "now": 0.66,
-    "change": -0.03
+    "change": 0.0
    },
    {
     "label": "Capital raised for AI in 2026 so far",
@@ -1182,17 +1182,13 @@
     "change": 0.0
    }
   ],
-  "prev_date": "2026-12-01",
+  "prev_date": "2026-12-02",
   "point": "+1.00,+0.00",
   "reading": "listing delayed, conditions mixed",
   "short_en": "listing delayed, conditions mixed",
   "short_es": "salida aplazada, condiciones mixtas",
-  "changes_en": [
-   "SoftBank moved +7 points against its reference."
-  ],
-  "changes_es": [
-   "SoftBank: +7 puntos frente a su referencia."
-  ],
+  "changes_en": [],
+  "changes_es": [],
   "issue": 11
  }
 ]
