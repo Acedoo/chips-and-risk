@@ -1086,37 +1086,37 @@
  },
  {
   "week": "2026-W50",
-  "date": "2026-12-11",
-  "headline_en": "This week: the lenders' lag in AI sell-offs is back inside its pre-2024 range; CoreWeave fell 11 points against its reference in a week; 1 of the six signs of a turning point are present.",
-  "headline_es": "Esta semana: el rezago de los prestamistas de la IA en sus peores jornadas ha vuelto a niveles anteriores a 2024; CoreWeave perdió 11 puntos frente a el resto de la cadena; aparecen 1 de las seis señales de punto de inflexión.",
+  "date": "2026-12-12",
+  "headline_en": "This week: the lenders' lag in AI sell-offs is back inside its pre-2024 range; CoreWeave fell 9 points against its reference in a week; 1 of the six signs of a turning point are present.",
+  "headline_es": "Esta semana: el rezago de los prestamistas de la IA en sus peores jornadas ha vuelto a niveles anteriores a 2024; CoreWeave perdió 9 puntos frente a el resto de la cadena; aparecen 1 de las seis señales de punto de inflexión.",
   "weekly": [
    {
     "label": "Lenders' gap in AI sell-offs, last 12 months",
     "fmt": "{:+.2f}",
-    "prev": -0.232,
+    "prev": -0.24,
     "now": -0.203,
-    "change": 0.029
+    "change": 0.037
    },
    {
     "label": "AI supply chain since ChatGPT",
     "fmt": "{:.2f}x",
-    "prev": 3.3710000000000004,
-    "now": 3.111,
-    "change": -0.26
+    "prev": 3.258,
+    "now": 3.134,
+    "change": -0.124
    },
    {
     "label": "Oracle against the AI chain since Jan 2025",
     "fmt": "{:+.0f}%",
-    "prev": -56.03,
-    "now": -57.13,
-    "change": -1.1
+    "prev": -58.76,
+    "now": -57.26,
+    "change": 1.5
    },
    {
     "label": "Oracle's largest item with OpenAI, share of its value",
     "fmt": "{:.1f}%",
-    "prev": 98.3,
-    "now": 109.4,
-    "change": 11.1
+    "prev": 108.5,
+    "now": 108.9,
+    "change": 0.4
    },
    {
     "label": "SoftBank against the Tokyo market since Jan 2025",
@@ -1128,23 +1128,23 @@
    {
     "label": "CoreWeave against the AI chain since Jan 2025",
     "fmt": "{:+.0f}%",
-    "prev": -15.28,
-    "now": -25.8,
-    "change": -10.52
+    "prev": -22.9,
+    "now": -31.71,
+    "change": -8.81
    },
    {
     "label": "10-year Treasury yield",
     "fmt": "{:.2f}%",
-    "prev": 5.076000213623047,
-    "now": 4.929,
-    "change": -0.147
+    "prev": 5.022000312805176,
+    "now": 4.883,
+    "change": -0.139
    },
    {
     "label": "Broadcom's largest item with Anthropic, share of its value",
     "fmt": "{:.1f}%",
-    "prev": 9.8,
-    "now": 10.5,
-    "change": 0.7
+    "prev": 10.6,
+    "now": 9.6,
+    "change": -1.0
    },
    {
     "label": "Lenders' link to chips and power, this year",
@@ -1182,20 +1182,16 @@
     "change": -1.0
    }
   ],
-  "prev_date": "2026-12-04",
+  "prev_date": "2026-12-05",
   "point": "+1.00,+0.00",
   "reading": "listing delayed, conditions mixed",
   "short_en": "listing delayed, conditions mixed",
   "short_es": "salida aplazada, condiciones mixtas",
   "changes_en": [
-   "New AI sell-off day on 2026-12-10.",
-   "The lenders' twelve-month gap moved from -0.24 to -0.20 points a day.",
-   "Signs of a frenzy: 6 to 5 of 6."
+   "CoreWeave moved -6 points against its reference."
   ],
   "changes_es": [
-   "Nueva jornada de fuerte caída de la IA: 2026-12-10.",
-   "El rezago de doce meses de los prestamistas pasó de -0,24 a -0,20 puntos al día.",
-   "Señales de frenesí: de 6 a 5 de 6."
+   "CoreWeave: -6 puntos frente a su referencia."
   ],
   "issue": 11
  }
