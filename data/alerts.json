@@ -1,7 +1,6 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-15",
  "alerts": [
-  "debt.csv is stale: last entry 2026-09-30, 73 days ago (limit 60).",
-  "Zone change, Broadcom's largest item with Anthropic, share of its value: from 'between' to 'could absorb'."
+  "debt.csv is stale: last entry 2026-09-30, 76 days ago (limit 60)."
  ]
 }

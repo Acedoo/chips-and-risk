@@ -1194,5 +1194,118 @@
    "CoreWeave: -6 puntos frente a su referencia."
   ],
   "issue": 11
+ },
+ {
+  "week": "2026-W51",
+  "date": "2026-12-15",
+  "headline_en": "This week: the lenders' lag in AI sell-offs is back inside its pre-2024 range; CoreWeave fell 8 points against its reference in a week; 1 of the six signs of a turning point are present.",
+  "headline_es": "Esta semana: el rezago de los prestamistas de la IA en sus peores jornadas ha vuelto a niveles anteriores a 2024; CoreWeave perdió 8 puntos frente a el resto de la cadena; aparecen 1 de las seis señales de punto de inflexión.",
+  "weekly": [
+   {
+    "label": "Lenders' gap in AI sell-offs, last 12 months",
+    "fmt": "{:+.2f}",
+    "prev": -0.24,
+    "now": -0.203,
+    "change": 0.037
+   },
+   {
+    "label": "AI supply chain since ChatGPT",
+    "fmt": "{:.2f}x",
+    "prev": 3.177,
+    "now": 3.102,
+    "change": -0.075
+   },
+   {
+    "label": "Oracle against the AI chain since Jan 2025",
+    "fmt": "{:+.0f}%",
+    "prev": -58.9,
+    "now": -56.18,
+    "change": 2.72
+   },
+   {
+    "label": "Oracle's largest item with OpenAI, share of its value",
+    "fmt": "{:.1f}%",
+    "prev": 111.6,
+    "now": 107.3,
+    "change": -4.3
+   },
+   {
+    "label": "SoftBank against the Tokyo market since Jan 2025",
+    "fmt": "{:+.0f}%",
+    "prev": 9.45,
+    "now": 16.6,
+    "change": 7.15
+   },
+   {
+    "label": "CoreWeave against the AI chain since Jan 2025",
+    "fmt": "{:+.0f}%",
+    "prev": -25.36,
+    "now": -33.0,
+    "change": -7.64
+   },
+   {
+    "label": "10-year Treasury yield",
+    "fmt": "{:.2f}%",
+    "prev": 5.004000186920166,
+    "now": 4.859,
+    "change": -0.145
+   },
+   {
+    "label": "Broadcom's largest item with Anthropic, share of its value",
+    "fmt": "{:.1f}%",
+    "prev": 10.9,
+    "now": 9.7,
+    "change": -1.2
+   },
+   {
+    "label": "Lenders' link to chips and power, this year",
+    "fmt": "{:+.1f}",
+    "prev": 0.66,
+    "now": 0.66,
+    "change": 0.0
+   },
+   {
+    "label": "Capital raised for AI in 2026 so far",
+    "fmt": "{:,.0f}",
+    "prev": 346.0,
+    "now": 346.0,
+    "change": 0.0
+   },
+   {
+    "label": "Committed credit recognised on the balance sheet",
+    "fmt": "{:.0f}%",
+    "prev": 30.5,
+    "now": 30.5,
+    "change": 0.0
+   },
+   {
+    "label": "Signs of a turning point",
+    "fmt": "{:.0f}",
+    "prev": 1,
+    "now": 1.0,
+    "change": 0.0
+   },
+   {
+    "label": "Signs of a late frenzy",
+    "fmt": "{:.0f}",
+    "prev": 6,
+    "now": 5.0,
+    "change": -1.0
+   }
+  ],
+  "prev_date": "2026-12-08",
+  "point": "+1.00,+0.00",
+  "reading": "listing delayed, conditions mixed",
+  "short_en": "listing delayed, conditions mixed",
+  "short_es": "salida aplazada, condiciones mixtas",
+  "changes_en": [
+   "15 new sentences on guarantees in SEC filings.",
+   "SoftBank moved +5 points against its reference."
+  ],
+  "changes_es": [
+   "15 frases nuevas sobre garantías en los documentos presentados ante la SEC.",
+   "SoftBank: +5 puntos frente a su referencia."
+  ],
+  "issue": 12
  }
 ]
