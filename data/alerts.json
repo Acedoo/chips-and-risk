@@ -1,6 +1,7 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "alerts": [
-  "debt.csv is stale: last entry 2026-09-30, 76 days ago (limit 60)."
+  "debt.csv is stale: last entry 2026-09-30, 77 days ago (limit 60).",
+  "Zone change, SoftBank against the Tokyo market since Jan 2025: from 'bottom of 52-week range' to 'middle of 52-week range'."
  ]
 }

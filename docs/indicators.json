@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "lenders_gap": {
   "yearly": {
    "2016": [
@@ -272,32 +272,32 @@
    "tenant": "OpenAI",
    "kind": "contracted",
    "amount_bn": 22.4,
-   "pct_of_value": 107.9,
-   "value_note": "scaled to 2026-12-15"
+   "pct_of_value": 114.3,
+   "value_note": "scaled to 2026-12-14"
   },
   {
    "company": "Oracle",
    "tenant": "OpenAI",
    "kind": "contracted",
    "amount_bn": 300,
-   "pct_of_value": 97.9,
-   "value_note": "scaled to 2026-12-15"
+   "pct_of_value": 107.3,
+   "value_note": "scaled to 2026-12-14"
   },
   {
    "company": "SoftBank",
    "tenant": "OpenAI",
    "kind": "invested",
    "amount_bn": 64.6,
-   "pct_of_value": 48.5,
-   "value_note": "scaled to 2026-12-14"
+   "pct_of_value": 45.2,
+   "value_note": "scaled to 2026-12-16"
   },
   {
    "company": "Broadcom",
    "tenant": "Anthropic",
    "kind": "leases",
    "amount_bn": 161.2,
-   "pct_of_value": 9.5,
-   "value_note": "scaled to 2026-12-15"
+   "pct_of_value": 9.7,
+   "value_note": "scaled to 2026-12-14"
   },
   {
    "company": "Microsoft",
@@ -305,7 +305,7 @@
    "kind": "contracted",
    "amount_bn": 250,
    "pct_of_value": 7.9,
-   "value_note": "scaled to 2026-12-15"
+   "value_note": "scaled to 2026-12-14"
   },
   {
    "company": "Amazon",
@@ -313,7 +313,7 @@
    "kind": "contracted",
    "amount_bn": 138,
    "pct_of_value": 5.0,
-   "value_note": "scaled to 2026-12-15"
+   "value_note": "scaled to 2026-12-14"
   },
   {
    "company": "Amazon",
@@ -321,7 +321,7 @@
    "kind": "contracted",
    "amount_bn": 110,
    "pct_of_value": 4.0,
-   "value_note": "scaled to 2026-12-15"
+   "value_note": "scaled to 2026-12-14"
   },
   {
    "company": "Nvidia",
@@ -329,7 +329,7 @@
    "kind": "guarantee cap",
    "amount_bn": 105,
    "pct_of_value": 3.6,
-   "value_note": "scaled to 2026-12-15"
+   "value_note": "scaled to 2026-12-14"
   },
   {
    "company": "Alphabet",
@@ -337,7 +337,7 @@
    "kind": "contracted",
    "amount_bn": 111.1,
    "pct_of_value": 3.4,
-   "value_note": "scaled to 2026-12-15"
+   "value_note": "scaled to 2026-12-14"
   },
   {
    "company": "Microsoft",
@@ -345,7 +345,7 @@
    "kind": "contracted",
    "amount_bn": 31.4,
    "pct_of_value": 1.0,
-   "value_note": "scaled to 2026-12-15"
+   "value_note": "scaled to 2026-12-14"
   }
  ],
  "commitment": [
@@ -918,8 +918,12 @@
   "frenzy_count": 5,
   "turning_count": 1
  },
- "changes": [],
- "changes_es": [],
+ "changes": [
+  "SoftBank moved +11 points against its reference."
+ ],
+ "changes_es": [
+  "SoftBank: +11 puntos frente a su referencia."
+ ],
  "kpis": [
   {
    "zone": "the 2016-2023 range",
@@ -930,11 +934,11 @@
    "dfmt": "{:.2f}",
    "bad": "down",
    "kind": "range",
-   "lo": -1.4392396828829235,
+   "lo": -1.4392444243045477,
    "hi": 0.302,
    "zones": [
     [
-     -1.4392396828829235,
+     -1.4392444243045477,
      -0.599,
      "#E04F4F",
      "beyond every year since 2024"
@@ -965,7 +969,7 @@
    "zone": "within past booms; bear market",
    "label": "AI supply chain since ChatGPT",
    "unit": "times its level at launch",
-   "value": 3.12,
+   "value": 3.102,
    "fmt": "{:.2f}x",
    "dfmt": "{:.2f}x",
    "bad": null,
@@ -980,20 +984,20 @@
      "range of past booms at the same age"
     ]
    ],
-   "reading": "Within the range of past booms at 4.0 years. 21% below its peak: past the 20% mark that defines a bear market.",
+   "reading": "Within the range of past booms at 4.0 years. 22% below its peak: past the 20% mark that defines a bear market.",
    "scale_note": "Grey band: past booms at the same age (chart above)",
    "changes": {
-    "1W": -0.0821,
-    "1M": -0.3817,
-    "3M": -0.4925,
-    "YTD": 0.3016
+    "1W": -0.075,
+    "1M": -0.3999,
+    "3M": -0.539,
+    "YTD": 0.2835
    }
   },
   {
    "zone": "bottom of 52-week range",
    "label": "Oracle against the AI chain since Jan 2025",
    "unit": "%",
-   "value": -52.14,
+   "value": -56.18,
    "fmt": "{:+.0f}%",
    "dfmt": "{:.0f} pts",
    "bad": "down",
@@ -1004,17 +1008,17 @@
    "reading": "Near the bottom of its 52-week range: the market keeps weighing its exposure to OpenAI.",
    "scale_note": "Bar: its 52-week range",
    "changes": {
-    "1W": 6.03,
-    "1M": -2.89,
-    "3M": -6.69,
-    "YTD": -39.24
+    "1W": 2.72,
+    "1M": -6.93,
+    "3M": -12.04,
+    "YTD": -43.28
    }
   },
   {
    "zone": "exposed",
    "label": "Oracle's largest item with OpenAI, share of its value",
    "unit": "%",
-   "value": 97.9,
+   "value": 107.3,
    "fmt": "{:.1f}%",
    "dfmt": "{:.1f} pts",
    "bad": "up",
@@ -1044,17 +1048,17 @@
    "reading": "Over 20% of its value rests on one tenant: in the zone of the exposed companies.",
    "scale_note": "Zones are this paper's reading of Table 3: the giants sit under 10%, the exposed above 20%",
    "changes": {
-    "1W": -4.3,
-    "1M": 22.9,
+    "1W": -13.7,
+    "1M": 13.5,
     "3M": null,
     "YTD": null
    }
   },
   {
-   "zone": "bottom of 52-week range",
+   "zone": "middle of 52-week range",
    "label": "SoftBank against the Tokyo market since Jan 2025",
    "unit": "%",
-   "value": 16.81,
+   "value": 27.52,
    "fmt": "{:+.0f}%",
    "dfmt": "{:.0f} pts",
    "bad": "down",
@@ -1062,20 +1066,20 @@
    "lo": -9.17,
    "hi": 172.58,
    "zones": [],
-   "reading": "Near the bottom of its 52-week range: the market keeps weighing its exposure to OpenAI.",
+   "reading": "In the middle of its 52-week range.",
    "scale_note": "Bar: its 52-week range",
    "changes": {
-    "1W": 14.92,
-    "1M": 4.03,
-    "3M": -64.15,
-    "YTD": -41.11
+    "1W": 19.29,
+    "1M": 17.66,
+    "3M": -63.74,
+    "YTD": -30.4
    }
   },
   {
    "zone": "bottom of 52-week range",
    "label": "CoreWeave against the AI chain since Jan 2025",
    "unit": "%",
-   "value": -29.24,
+   "value": -33.0,
    "fmt": "{:+.0f}%",
    "dfmt": "{:.0f} pts",
    "bad": "down",
@@ -1086,17 +1090,17 @@
    "reading": "Near the bottom of its 52-week range: the market keeps weighing its exposure to OpenAI.",
    "scale_note": "Bar: its 52-week range",
    "changes": {
-    "1W": -2.72,
-    "1M": -10.09,
-    "3M": -45.58,
-    "YTD": -54.04
+    "1W": -7.64,
+    "1M": -13.85,
+    "3M": -51.42,
+    "YTD": -57.8
    }
   },
   {
    "zone": "",
    "label": "10-year Treasury yield",
    "unit": "%",
-   "value": 4.863,
+   "value": 4.859,
    "fmt": "{:.2f}%",
    "dfmt": "{:.2f} pts",
    "bad": "up",
@@ -1107,17 +1111,17 @@
    "reading": "Dearer refinancing matters for a build-out financed with debt.",
    "scale_note": "Bar: its 20-year range (FRED)",
    "changes": {
-    "1W": -0.141,
-    "1M": -0.291,
-    "3M": -0.133,
-    "YTD": 0.7
+    "1W": -0.145,
+    "1M": -0.295,
+    "3M": -0.102,
+    "YTD": 0.696
    }
   },
   {
    "zone": "could absorb",
    "label": "Broadcom's largest item with Anthropic, share of its value",
    "unit": "%",
-   "value": 9.5,
+   "value": 9.7,
    "fmt": "{:.1f}%",
    "dfmt": "{:.1f} pts",
    "bad": "up",
@@ -1147,8 +1151,8 @@
    "reading": "Under 10% of its value: in the zone of the companies that could absorb a failure.",
    "scale_note": "Zones are this paper's reading of Table 3: the giants sit under 10%, the exposed above 20%",
    "changes": {
-    "1W": -1.2,
-    "1M": 0.0,
+    "1W": -1.4,
+    "1M": -0.2,
     "3M": null,
     "YTD": null
    }
@@ -1274,34 +1278,35 @@
  "freshness": {
   "bets.csv": {
    "latest": "2026-10-21",
-   "age_days": 55,
+   "age_days": 56,
    "limit_days": 60,
    "stale": false
   },
   "debt.csv": {
    "latest": "2026-09-30",
-   "age_days": 76,
+   "age_days": 77,
    "limit_days": 60,
    "stale": true
   },
   "tenants.csv": {
    "latest": "2026-09-30",
-   "age_days": 76,
+   "age_days": 77,
    "limit_days": 90,
    "stale": false
   },
   "events.csv": {
    "latest": "2026-11-25",
-   "age_days": 20,
+   "age_days": 21,
    "limit_days": 45,
    "stale": false
   }
  },
  "alerts": [
-  "debt.csv is stale: last entry 2026-09-30, 76 days ago (limit 60)."
+  "debt.csv is stale: last entry 2026-09-30, 77 days ago (limit 60).",
+  "Zone change, SoftBank against the Tokyo market since Jan 2025: from 'bottom of 52-week range' to 'middle of 52-week range'."
  ],
- "headline": "This week: the lenders' lag in AI sell-offs is back inside its pre-2024 range; SoftBank rose 15 points against its reference in a week; 1 of the six signs of a turning point are present.",
- "headline_es": "Esta semana: el rezago de los prestamistas de la IA en sus peores jornadas ha vuelto a niveles anteriores a 2024; SoftBank gan\u00f3 15 puntos frente a la bolsa de Tokio; aparecen 1 de las seis se\u00f1ales de punto de inflexi\u00f3n.",
+ "headline": "This week: the lenders' lag in AI sell-offs is back inside its pre-2024 range; SoftBank rose 19 points against its reference in a week; 1 of the six signs of a turning point are present.",
+ "headline_es": "Esta semana: el rezago de los prestamistas de la IA en sus peores jornadas ha vuelto a niveles anteriores a 2024; SoftBank gan\u00f3 19 puntos frente a la bolsa de Tokio; aparecen 1 de las seis se\u00f1ales de punto de inflexi\u00f3n.",
  "needle": {
   "nv": 2,
   "x": 1.0,
@@ -1317,19 +1322,19 @@
  },
  "ai_now": {
   "years_now": 4.04,
-  "level_now": 312.0,
-  "date_now": "2026-12-15"
+  "level_now": 310.2,
+  "date_now": "2026-12-14"
  },
  "n_filings": 121,
  "rates": {
-  "last": 4.863,
-  "date": "2026-12-15",
-  "change_3m_bp": -13.3
+  "last": 4.859,
+  "date": "2026-12-14",
+  "change_3m_bp": -10.2
  },
  "exposed_last": {
-  "ORCL": -52.14,
-  "CRWV": -29.24,
-  "9984.T": 16.81
+  "ORCL": -56.18,
+  "CRWV": -33.0,
+  "9984.T": 27.52
  },
  "missing_tickers": []
 }
