@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "lenders_gap": {
   "yearly": {
    "2016": [
@@ -288,8 +288,8 @@
    "tenant": "OpenAI",
    "kind": "invested",
    "amount_bn": 64.6,
-   "pct_of_value": 41.6,
-   "value_note": "scaled to 2026-12-17"
+   "pct_of_value": 40.3,
+   "value_note": "scaled to 2026-12-18"
   },
   {
    "company": "Broadcom",
@@ -918,14 +918,8 @@
   "frenzy_count": 5,
   "turning_count": 1
  },
- "changes": [
-  "CoreWeave moved +11 points against its reference.",
-  "SoftBank moved +9 points against its reference."
- ],
- "changes_es": [
-  "CoreWeave: +11 puntos frente a su referencia.",
-  "SoftBank: +9 puntos frente a su referencia."
- ],
+ "changes": [],
+ "changes_es": [],
  "kpis": [
   {
    "zone": "the 2016-2023 range",
@@ -936,11 +930,11 @@
    "dfmt": "{:.2f}",
    "bad": "down",
    "kind": "range",
-   "lo": -1.4392378659253506,
+   "lo": -1.4392374082477672,
    "hi": 0.302,
    "zones": [
     [
-     -1.4392378659253506,
+     -1.4392374082477672,
      -0.599,
      "#E04F4F",
      "beyond every year since 2024"
@@ -1050,8 +1044,8 @@
    "reading": "Over 20% of its value rests on one tenant: in the zone of the exposed companies.",
    "scale_note": "Zones are this paper's reading of Table 3: the giants sit under 10%, the exposed above 20%",
    "changes": {
-    "1W": -1.6,
-    "1M": 19.9,
+    "1W": -12.4,
+    "1M": 2.1,
     "3M": null,
     "YTD": null
    }
@@ -1060,7 +1054,7 @@
    "zone": "middle of 52-week range",
    "label": "SoftBank against the Tokyo market since Jan 2025",
    "unit": "%",
-   "value": 36.59,
+   "value": 39.35,
    "fmt": "{:+.0f}%",
    "dfmt": "{:.0f} pts",
    "bad": "down",
@@ -1071,10 +1065,10 @@
    "reading": "In the middle of its 52-week range.",
    "scale_note": "Bar: its 52-week range",
    "changes": {
-    "1W": 24.03,
-    "1M": 29.36,
-    "3M": -55.07,
-    "YTD": -21.33
+    "1W": 27.8,
+    "1M": 28.1,
+    "3M": -54.89,
+    "YTD": -18.57
    }
   },
   {
@@ -1102,7 +1096,7 @@
    "zone": "",
    "label": "10-year Treasury yield",
    "unit": "%",
-   "value": 4.895,
+   "value": 4.971,
    "fmt": "{:.2f}%",
    "dfmt": "{:.2f} pts",
    "bad": "up",
@@ -1113,10 +1107,10 @@
    "reading": "Dearer refinancing matters for a build-out financed with debt.",
    "scale_note": "Bar: its 20-year range (FRED)",
    "changes": {
-    "1W": -0.042,
-    "1M": -0.226,
-    "3M": -0.111,
-    "YTD": 0.732
+    "1W": 0.042,
+    "1M": -0.132,
+    "3M": 0.024,
+    "YTD": 0.808
    }
   },
   {
@@ -1153,8 +1147,8 @@
    "reading": "Under 10% of its value: in the zone of the companies that could absorb a failure.",
    "scale_note": "Zones are this paper's reading of Table 3: the giants sit under 10%, the exposed above 20%",
    "changes": {
-    "1W": -1.1,
-    "1M": -0.3,
+    "1W": -1.3,
+    "1M": -0.5,
     "3M": null,
     "YTD": null
    }
@@ -1270,7 +1264,7 @@
    "reading": "5 of the six features are present.",
    "scale_note": "Each sign tied to a data series or a sourced event",
    "changes": {
-    "1W": -1.0,
+    "1W": 0.0,
     "1M": -1.0,
     "3M": null,
     "YTD": null
@@ -1280,35 +1274,34 @@
  "freshness": {
   "bets.csv": {
    "latest": "2026-10-21",
-   "age_days": 57,
+   "age_days": 58,
    "limit_days": 60,
    "stale": false
   },
   "debt.csv": {
    "latest": "2026-09-30",
-   "age_days": 78,
+   "age_days": 79,
    "limit_days": 60,
    "stale": true
   },
   "tenants.csv": {
    "latest": "2026-09-30",
-   "age_days": 78,
+   "age_days": 79,
    "limit_days": 90,
    "stale": false
   },
   "events.csv": {
    "latest": "2026-11-25",
-   "age_days": 22,
+   "age_days": 23,
    "limit_days": 45,
    "stale": false
   }
  },
  "alerts": [
-  "debt.csv is stale: last entry 2026-09-30, 78 days ago (limit 60).",
-  "Zone change, AI supply chain since ChatGPT: from 'within past booms; bear market' to 'within past booms'."
+  "debt.csv is stale: last entry 2026-09-30, 79 days ago (limit 60)."
  ],
- "headline": "This week: the lenders' lag in AI sell-offs is back inside its pre-2024 range; SoftBank rose 24 points against its reference in a week; 1 of the six signs of a turning point are present.",
- "headline_es": "Esta semana: el rezago de los prestamistas de la IA en sus peores jornadas ha vuelto a niveles anteriores a 2024; SoftBank gan\u00f3 24 puntos frente a la bolsa de Tokio; aparecen 1 de las seis se\u00f1ales de punto de inflexi\u00f3n.",
+ "headline": "This week: the lenders' lag in AI sell-offs is back inside its pre-2024 range; SoftBank rose 28 points against its reference in a week; 1 of the six signs of a turning point are present.",
+ "headline_es": "Esta semana: el rezago de los prestamistas de la IA en sus peores jornadas ha vuelto a niveles anteriores a 2024; SoftBank gan\u00f3 28 puntos frente a la bolsa de Tokio; aparecen 1 de las seis se\u00f1ales de punto de inflexi\u00f3n.",
  "needle": {
   "nv": 2,
   "x": 1.0,
@@ -1329,14 +1322,14 @@
  },
  "n_filings": 121,
  "rates": {
-  "last": 4.895,
-  "date": "2026-12-16",
-  "change_3m_bp": -11.1
+  "last": 4.971,
+  "date": "2026-12-17",
+  "change_3m_bp": 2.4
  },
  "exposed_last": {
   "ORCL": -51.21,
   "CRWV": -21.69,
-  "9984.T": 36.59
+  "9984.T": 39.35
  },
  "missing_tickers": []
 }
