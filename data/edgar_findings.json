@@ -1437,5 +1437,209 @@
   ],
   "amounts": [],
   "sentence": "Creation of a Direct Financial Obligation or an Obligation under an Off-Balance Sheet Arrangement of a Registrant."
+ },
+ {
+  "company": "ORCL",
+  "form": "10-Q",
+  "date": "2026-12-15",
+  "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+  "terms": [
+   "unconditional purchase obligation"
+  ],
+  "amounts": [],
+  "sentence": "14 Table of Contents ORACLE CORPORATION NOTES TO CONDENSED CONSOLIDATED FINANCIAL STATEMENTS\u2014(Continued) November 30, 2026 (Unaudited) Unconditional Obligations In the ordinary course of business, we enter into certain unconditional purchase obligations with our suppliers."
+ },
+ {
+  "company": "AVGO",
+  "form": "10-K",
+  "date": "2026-12-16",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "terms": [
+   "residual value guarantee"
+  ],
+  "amounts": [],
+  "sentence": "These arrangements have imposed and may continue to impose financial obligations, including residual value guarantees, which may increase our exposure to counterparty credit risk and/or decrease in the value of the underlying assets."
+ },
+ {
+  "company": "AVGO",
+  "form": "10-K",
+  "date": "2026-12-16",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "terms": [
+   "residual value guarantee"
+  ],
+  "amounts": [],
+  "sentence": "In connection with our design wins, some of our customers, including our AI customers who need our custom XPUs for additional compute capacity but have constrained resources or capital, have sought and may continue to seek alternative financing arrangements from us, including residual value guarantees or novel or deferred payment models, which could increase our counterparty credit risk and adversely affect our business, financial condition or results of operations."
+ },
+ {
+  "company": "AVGO",
+  "form": "10-K",
+  "date": "2026-12-16",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "terms": [
+   "vendor financing"
+  ],
+  "amounts": [],
+  "sentence": "We make significant decisions about business volumes, production schedules, CMs, outsourcing, internal fabrication utilization and other resource requirements, as well as the structure of the sales contracts such as those that provide elements of vendor financing, based on customer requirements or estimates thereof, which may not be accurate and could rapidly change."
+ },
+ {
+  "company": "AVGO",
+  "form": "10-K",
+  "date": "2026-12-16",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "terms": [
+   "residual value guarantee",
+   "vendor financing"
+  ],
+  "amounts": [],
+  "sentence": "Moreover, we may offer and have offered forms of vendor financing agreements, including residual value guarantees, loans and novel or deferred payment models for the leasing of AI racks or systems based on our XPUs to effectively compete, any of which could materially adversely affect our revenue, free cash flow or gross margin and expose us to counterparty credit risk."
+ },
+ {
+  "company": "AVGO",
+  "form": "10-K",
+  "date": "2026-12-16",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "terms": [
+   "residual value guarantee"
+  ],
+  "amounts": [],
+  "sentence": "22 Table of Co n t e n t s Furthermore, we have entered into and may enter into financing arrangements where we provide a residual value guarantee to support our strategic initiatives or other corporate purposes, which could increase our fixed obligations and expose us to counterparty credit risk and/or a decrease in value of the underlying assets, negatively affect our financial condition and reduce our financial and business flexibility."
+ },
+ {
+  "company": "AVGO",
+  "form": "10-K",
+  "date": "2026-12-16",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "terms": [
+   "residual value guarantee"
+  ],
+  "amounts": [],
+  "sentence": "We receive credit ratings from the major credit rating agencies in the U.S., and any downgrade in our credit rating or the ratings of our indebtedness, including due to residual value guarantees and other financing arrangements, or adverse conditions in the debt capital markets, could materially adversely affect our business, financial condition or results of operations and restrict our ability to obtain financing at favorable rates."
+ },
+ {
+  "company": "AVGO",
+  "form": "10-K",
+  "date": "2026-12-16",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "terms": [
+   "residual value guarantee"
+  ],
+  "amounts": [],
+  "sentence": "We have provided residual value guarantees (\u201cRVGs\u201d), which are contingent liabilities we believe would have a low probability of being triggered because they are suppo rted by the revenue of our customers and the sustaining value of the underlying assets."
+ },
+ {
+  "company": "AVGO",
+  "form": "10-K",
+  "date": "2026-12-16",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "terms": [
+   "vendor financing"
+  ],
+  "amounts": [
+   "$58,827 million"
+  ],
+  "sentence": "Our short-term and long-term liquidity requirements primarily arise from: (i) working capital requirements, (ii) research and development and capital expenditure needs, (iii) cash dividend payments (if and when declared by our Board of Directors), (iv) interest and principal payments related to our $58,827 million of outstanding indebtedness, (v) payment of income taxes, (vi) discretionary stock repurchases, (vii) business acquisitions and investments we may make from time to time, and (viii) contingent and non-contingent vendor financing arrangements."
+ },
+ {
+  "company": "AVGO",
+  "form": "10-K",
+  "date": "2026-12-16",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "terms": [
+   "residual value guarantee"
+  ],
+  "amounts": [],
+  "sentence": "In certain arrangements, we provide residual value guarantees (\u201cRVGs\u201d) to financiers of AI racks."
+ },
+ {
+  "company": "AVGO",
+  "form": "10-K",
+  "date": "2026-12-16",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "terms": [
+   "not yet commenced"
+  ],
+  "amounts": [
+   "$ 1,195 ",
+   "$ 1,318 ",
+   "$ 141 ",
+   "$ 144 "
+  ],
+  "sentence": "Supplemental balance sheet information related to operating leases was as follows: Classification on the Consolidated Balance Sheets November 1, 2026 November 2, 2025 (In millions) ROU assets Other long-term assets $ 1,195 $ 1,318 Short-term lease liabilities Other current liabilities $ 141 $ 144 Long-term lease liabilities Other long-term liabilities $ 1,018 $ 1,181 As of November 1, 2026, we have entered into a data center lease that has not yet commenced with $ 394 million of future lease payments."
+ },
+ {
+  "company": "AVGO",
+  "form": "10-K",
+  "date": "2026-12-16",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "terms": [
+   "financial guarantee",
+   "special purpose entity"
+  ],
+  "amounts": [],
+  "sentence": "Financial Guarantees Guarantees with a Special Purpose Entity (\u201cSPE\u201d) In October 2026, we entered into an arrangement with an SPE, deemed to be a VIE, whereby the SPE purchases AI racks, which include custom AI accelerators designed by us, and leases the AI racks over 5 -year lease terms."
+ },
+ {
+  "company": "AVGO",
+  "form": "10-K",
+  "date": "2026-12-16",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "terms": [
+   "residual value guarantee"
+  ],
+  "amounts": [],
+  "sentence": "In connection with the arrangement, we provided residual value guarantees (\u201cRVGs\u201d) to the lenders of the SPE, whereby we guarantee the remaining lease obligation if both the lessee defaults and the value of the AI rack assets is insufficient to cover the remaining lease obligation ."
+ },
+ {
+  "company": "AVGO",
+  "form": "10-K",
+  "date": "2026-12-16",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "terms": [
+   "maximum potential"
+  ],
+  "amounts": [
+   "$ 43 billion"
+  ],
+  "sentence": "The maximum potential liability under the RVGs is capped at $ 43 billion."
+ },
+ {
+  "company": "AVGO",
+  "form": "10-K",
+  "date": "2026-12-16",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "terms": [
+   "maximum potential"
+  ],
+  "amounts": [
+   "$ 5.5 billion"
+  ],
+  "sentence": "Our maximum potential exposure is $ 5.5 billion."
+ },
+ {
+  "company": "AVGO",
+  "form": "10-K",
+  "date": "2026-12-16",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "terms": [
+   "maximum potential"
+  ],
+  "amounts": [
+   "$ 29 billion"
+  ],
+  "sentence": "The maximum potential liability under the RVGs is capped at $ 29 billion."
+ },
+ {
+  "company": "AVGO",
+  "form": "10-K",
+  "date": "2026-12-16",
+  "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+  "terms": [
+   "maximum potential"
+  ],
+  "amounts": [
+   "$ 1.5 billion"
+  ],
+  "sentence": "As of November 1, 2026, our maximum potential liability under the RVGs was $ 1.5 billion, the RVGs\u2019 fair value was not material, and there have been no events that would trigger any potential RVG payments."
  }
 ]
