@@ -1,19 +1,19 @@
-# Chips and Risk, week to 2026-12-22
+# Chips and Risk, week to 2026-12-23
 
-This week: the lenders' lag in AI sell-offs is back inside its pre-2024 range; SoftBank rose 33 points against its reference in a week; 1 of the six signs of a turning point are present.
+This week: the lenders' lag in AI sell-offs is back inside its pre-2024 range; CoreWeave rose 19 points against its reference in a week; 1 of the six signs of a turning point are present.
 
-Against 2026-12-15:
+Against 2026-12-16:
 
 | Number | A week ago | Now | Change |
 |---|---|---|---|
 | Lenders' gap in AI sell-offs, last 12 months | -0.20 | -0.20 | 0.00 |
-| AI supply chain since ChatGPT | 3.12x | 3.37x | +0.25x (zone: within past booms; bear market to within past booms) |
-| Oracle against the AI chain since Jan 2025 | -52% | -50% | +2 pts |
-| Oracle's largest item with OpenAI, share of its value | 97.9% | 87.5% | -10.4 pts |
-| SoftBank against the Tokyo market since Jan 2025 | +17% | +50% | +34 pts (zone: bottom of 52-week range to middle of 52-week range) |
-| CoreWeave against the AI chain since Jan 2025 | -29% | -14% | +15 pts |
+| AI supply chain since ChatGPT | 3.10x | 3.37x | +0.27x (zone: within past booms; bear market to within past booms) |
+| Oracle against the AI chain since Jan 2025 | -56% | -50% | +6 pts |
+| Oracle's largest item with OpenAI, share of its value | 107.3% | 87.5% | -19.8 pts |
+| SoftBank against the Tokyo market since Jan 2025 | +28% | +44% | +16 pts |
+| CoreWeave against the AI chain since Jan 2025 | -33% | -14% | +19 pts |
 | 10-year Treasury yield | 4.86% | 5.01% | +0.15 pts |
-| Broadcom's largest item with Anthropic, share of its value | 9.5% | 8.4% | -1.1 pts |
+| Broadcom's largest item with Anthropic, share of its value | 9.7% | 8.4% | -1.3 pts |
 | Lenders' link to chips and power, this year | +0.7 | +0.6 | -0.1 |
 | Capital raised for AI in 2026 so far | 346 | 346 | 0 |
 | Committed credit recognised on the balance sheet | 30% | 30% | 0 pts |
