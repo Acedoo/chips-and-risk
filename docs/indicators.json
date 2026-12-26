@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "lenders_gap": {
   "yearly": {
    "2016": [
@@ -288,7 +288,7 @@
    "tenant": "OpenAI",
    "kind": "invested",
    "amount_bn": 64.6,
-   "pct_of_value": 38.8,
+   "pct_of_value": 38.4,
    "value_note": "scaled to 2026-12-25"
   },
   {
@@ -918,12 +918,8 @@
   "frenzy_count": 5,
   "turning_count": 1
  },
- "changes": [
-  "CoreWeave moved +6 points against its reference."
- ],
- "changes_es": [
-  "CoreWeave: +6 puntos frente a su referencia."
- ],
+ "changes": [],
+ "changes_es": [],
  "kpis": [
   {
    "zone": "the 2016-2023 range",
@@ -934,11 +930,11 @@
    "dfmt": "{:.2f}",
    "bad": "down",
    "kind": "range",
-   "lo": -1.4392481156093855,
+   "lo": -1.439241262073236,
    "hi": 0.302,
    "zones": [
     [
-     -1.4392481156093855,
+     -1.439241262073236,
      -0.599,
      "#E04F4F",
      "beyond every year since 2024"
@@ -1048,8 +1044,8 @@
    "reading": "Over 20% of its value rests on one tenant: in the zone of the exposed companies.",
    "scale_note": "Zones are this paper's reading of Table 3: the giants sit under 10%, the exposed above 20%",
    "changes": {
-    "1W": -4.3,
-    "1M": -3.3,
+    "1W": -5.9,
+    "1M": -13.7,
     "3M": null,
     "YTD": null
    }
@@ -1058,7 +1054,7 @@
    "zone": "middle of 52-week range",
    "label": "SoftBank against the Tokyo market since Jan 2025",
    "unit": "%",
-   "value": 42.31,
+   "value": 44.29,
    "fmt": "{:+.0f}%",
    "dfmt": "{:.0f} pts",
    "bad": "down",
@@ -1069,10 +1065,10 @@
    "reading": "In the middle of its 52-week range.",
    "scale_note": "Bar: its 52-week range",
    "changes": {
-    "1W": 2.59,
-    "1M": 51.48,
-    "3M": -44.97,
-    "YTD": -15.61
+    "1W": 4.57,
+    "1M": 53.46,
+    "3M": -42.99,
+    "YTD": -13.63
    }
   },
   {
@@ -1151,8 +1147,8 @@
    "reading": "Under 10% of its value: in the zone of the companies that could absorb a failure.",
    "scale_note": "Zones are this paper's reading of Table 3: the giants sit under 10%, the exposed above 20%",
    "changes": {
-    "1W": -1.0,
-    "1M": -2.4,
+    "1W": -0.9,
+    "1M": -2.7,
     "3M": null,
     "YTD": null
    }
@@ -1278,32 +1274,32 @@
  "freshness": {
   "bets.csv": {
    "latest": "2026-10-21",
-   "age_days": 65,
+   "age_days": 66,
    "limit_days": 60,
    "stale": true
   },
   "debt.csv": {
    "latest": "2026-09-30",
-   "age_days": 86,
+   "age_days": 87,
    "limit_days": 60,
    "stale": true
   },
   "tenants.csv": {
    "latest": "2026-09-30",
-   "age_days": 86,
+   "age_days": 87,
    "limit_days": 90,
    "stale": false
   },
   "events.csv": {
    "latest": "2026-11-25",
-   "age_days": 30,
+   "age_days": 31,
    "limit_days": 45,
    "stale": false
   }
  },
  "alerts": [
-  "bets.csv is stale: last entry 2026-10-21, 65 days ago (limit 60).",
-  "debt.csv is stale: last entry 2026-09-30, 86 days ago (limit 60)."
+  "bets.csv is stale: last entry 2026-10-21, 66 days ago (limit 60).",
+  "debt.csv is stale: last entry 2026-09-30, 87 days ago (limit 60)."
  ],
  "headline": "This week: the lenders' lag in AI sell-offs is back inside its pre-2024 range; CoreWeave rose 9 points against its reference in a week; 1 of the six signs of a turning point are present.",
  "headline_es": "Esta semana: el rezago de los prestamistas de la IA en sus peores jornadas ha vuelto a niveles anteriores a 2024; CoreWeave gan\u00f3 9 puntos frente a el resto de la cadena; aparecen 1 de las seis se\u00f1ales de punto de inflexi\u00f3n.",
@@ -1334,7 +1330,7 @@
  "exposed_last": {
   "ORCL": -50.49,
   "CRWV": -9.7,
-  "9984.T": 42.31
+  "9984.T": 44.29
  },
  "missing_tickers": []
 }
