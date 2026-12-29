@@ -1411,7 +1411,7 @@
  },
  {
   "week": "2026-W53",
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "headline_en": "This week: the lenders' lag in AI sell-offs is back inside its pre-2024 range; CoreWeave rose 9 points against its reference in a week; 1 of the six signs of a turning point are present.",
   "headline_es": "Esta semana: el rezago de los prestamistas de la IA en sus peores jornadas ha vuelto a niveles anteriores a 2024; CoreWeave ganó 9 puntos frente a el resto de la cadena; aparecen 1 de las seis señales de punto de inflexión.",
   "weekly": [
@@ -1425,50 +1425,50 @@
    {
     "label": "AI supply chain since ChatGPT",
     "fmt": "{:.2f}x",
-    "prev": 3.3560000000000003,
+    "prev": 3.3710000000000004,
     "now": 3.351,
-    "change": -0.005
+    "change": -0.02
    },
    {
     "label": "Oracle against the AI chain since Jan 2025",
     "fmt": "{:+.0f}%",
-    "prev": -50.09,
+    "prev": -50.39,
     "now": -50.49,
-    "change": -0.4
+    "change": -0.1
    },
    {
     "label": "Oracle's largest item with OpenAI, share of its value",
     "fmt": "{:.1f}%",
-    "prev": 87.3,
-    "now": 90.7,
-    "change": 3.4
+    "prev": 87.5,
+    "now": 89.9,
+    "change": 2.4
    },
    {
     "label": "SoftBank against the Tokyo market since Jan 2025",
     "fmt": "{:+.0f}%",
-    "prev": 39.72,
-    "now": 44.32,
-    "change": 4.6
+    "prev": 50.35,
+    "now": 39.2,
+    "change": -11.15
    },
    {
     "label": "CoreWeave against the AI chain since Jan 2025",
     "fmt": "{:+.0f}%",
-    "prev": -14.21,
+    "prev": -13.78,
     "now": -9.7,
-    "change": 4.51
+    "change": 4.08
    },
    {
     "label": "10-year Treasury yield",
     "fmt": "{:.2f}%",
-    "prev": 5.022000312805176,
-    "now": 5.028,
-    "change": 0.006
+    "prev": 5.009999752044678,
+    "now": 5.036,
+    "change": 0.026
    },
    {
     "label": "Broadcom's largest item with Anthropic, share of its value",
     "fmt": "{:.1f}%",
-    "prev": 8.6,
-    "now": 8.5,
+    "prev": 8.4,
+    "now": 8.3,
     "change": -0.1
    },
    {
@@ -1507,13 +1507,17 @@
     "change": 0.0
    }
   ],
-  "prev_date": "2026-12-21",
+  "prev_date": "2026-12-22",
   "point": "+1.00,-0.20",
   "reading": "listing delayed, conditions improving",
   "short_en": "listing delayed, conditions improving",
   "short_es": "salida aplazada, condiciones mejorando",
-  "changes_en": [],
-  "changes_es": [],
+  "changes_en": [
+   "SoftBank moved -5 points against its reference."
+  ],
+  "changes_es": [
+   "SoftBank: -5 puntos frente a su referencia."
+  ],
   "issue": 14
  }
 ]

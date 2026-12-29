@@ -1,7 +1,7 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "alerts": [
-  "bets.csv is stale: last entry 2026-10-21, 68 days ago (limit 60).",
-  "debt.csv is stale: last entry 2026-09-30, 89 days ago (limit 60)."
+  "bets.csv is stale: last entry 2026-10-21, 69 days ago (limit 60).",
+  "debt.csv is stale: last entry 2026-09-30, 90 days ago (limit 60)."
  ]
 }
