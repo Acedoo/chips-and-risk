@@ -1411,7 +1411,7 @@
  },
  {
   "week": "2026-W53",
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "headline_en": "This week: the lenders' lag in AI sell-offs is back inside its pre-2024 range; CoreWeave fell 7 points against its reference in a week; 1 of the six signs of a turning point are present.",
   "headline_es": "Esta semana: el rezago de los prestamistas de la IA en sus peores jornadas ha vuelto a niveles anteriores a 2024; CoreWeave perdió 7 puntos frente a el resto de la cadena; aparecen 1 de las seis señales de punto de inflexión.",
   "weekly": [
@@ -1446,9 +1446,9 @@
    {
     "label": "SoftBank against the Tokyo market since Jan 2025",
     "fmt": "{:+.0f}%",
-    "prev": 42.31,
+    "prev": 44.29,
     "now": 39.86,
-    "change": -2.45
+    "change": -4.43
    },
    {
     "label": "CoreWeave against the AI chain since Jan 2025",
@@ -1507,7 +1507,7 @@
     "change": 0.0
    }
   ],
-  "prev_date": "2026-12-25",
+  "prev_date": "2026-12-26",
   "point": "+1.00,-0.20",
   "reading": "listing delayed, conditions improving",
   "short_en": "listing delayed, conditions improving",

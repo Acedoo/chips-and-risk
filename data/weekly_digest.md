@@ -1,8 +1,8 @@
-# Chips and Risk, week to 2027-01-01
+# Chips and Risk, week to 2027-01-02
 
 This week: the lenders' lag in AI sell-offs is back inside its pre-2024 range; CoreWeave fell 7 points against its reference in a week; 1 of the six signs of a turning point are present.
 
-Against 2026-12-25:
+Against 2026-12-26:
 
 | Number | A week ago | Now | Change |
 |---|---|---|---|
@@ -10,7 +10,7 @@ Against 2026-12-25:
 | AI supply chain since ChatGPT | 3.35x | 3.25x | -0.10x |
 | Oracle against the AI chain since Jan 2025 | -50% | -52% | -1 pts |
 | Oracle's largest item with OpenAI, share of its value | 88.2% | 95.3% | +7.1 pts |
-| SoftBank against the Tokyo market since Jan 2025 | +42% | +40% | -2 pts |
+| SoftBank against the Tokyo market since Jan 2025 | +44% | +40% | -4 pts |
 | CoreWeave against the AI chain since Jan 2025 | -10% | -17% | -7 pts |
 | 10-year Treasury yield | 5.03% | 5.20% | +0.17 pts |
 | Broadcom's largest item with Anthropic, share of its value | 8.5% | 8.7% | +0.2 pts |
